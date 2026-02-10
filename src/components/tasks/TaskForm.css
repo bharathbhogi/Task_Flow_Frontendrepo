@@ -1,0 +1,38 @@
+/* Task Form Styles */
+.task-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .form-error {
+    padding: 12px 16px;
+    background: #fee2e2;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    color: #991b1b;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  
+  .task-form-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 8px;
+  }
+  
+  /* Responsive */
+  @media (max-width: 640px) {
+    .task-form-actions {
+      grid-template-columns: 1fr;
+    }
+  
+    .task-form-actions button:first-child {
+      order: 2;
+    }
+  
+    .task-form-actions button:last-child {
+      order: 1;
+    }
+  }

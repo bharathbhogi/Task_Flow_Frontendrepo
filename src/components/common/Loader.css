@@ -1,0 +1,67 @@
+/* Loader Styles */
+.loader-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 40px 20px;
+  }
+  
+  .loader-fullscreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    z-index: 9999;
+  }
+  
+  .spinner {
+    border-radius: 50%;
+    border: 3px solid #e5e7eb;
+    border-top-color: #6366f1;
+    animation: spin 0.8s linear infinite;
+  }
+  
+  .spinner-small {
+    width: 20px;
+    height: 20px;
+    border-width: 2px;
+  }
+  
+  .spinner-medium {
+    width: 40px;
+    height: 40px;
+    border-width: 3px;
+  }
+  
+  .spinner-large {
+    width: 60px;
+    height: 60px;
+    border-width: 4px;
+  }
+  
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  
+  .loader-text {
+    font-size: 14px;
+    color: #6b7280;
+    margin: 0;
+  }
+  
+  .loader-fullscreen .loader-text {
+    font-size: 16px;
+    color: #374151;
+  }
